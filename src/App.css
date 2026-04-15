@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #f6f8fa, #eaeef2);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Container */
+.container {
+  display: flex;
+  gap: 25px;
+  padding: 40px;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 25%;
+  background: #ffffffcc;
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.sidebar:hover {
+  transform: translateY(-5px);
+}
+
+/* Profile Image */
+.header img {
+  width: 130px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 12px;
+}
+
+/* Main Content */
+.main {
+  width: 75%;
+}
+
+/* Repo Card */
+.repo-card {
+  background: #ffffffcc;
+  backdrop-filter: blur(8px);
+  border: 1px solid #e1e4e8;
+  padding: 18px;
+  margin-top: 18px;
+  border-radius: 14px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.repo-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.repo-card::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #0366d6, #2ea44f);
+}
+
+/* Repo Title */
+.repo-card h3 {
+  margin-bottom: 6px;
+  color: #0366d6;
+}
+
+.repo-card:hover h3 {
+  color: #024ea2;
+}
+
+/* Repo Description */
+.repo-card p {
+  color: #586069;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Footer */
+.footer {
+  margin-top: 12px;
+  color: #2ea44f;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* ========================= */
+/* 🔥 RESPONSIVE DESIGN */
+/* ========================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .sidebar,
+  .main {
+    width: 100%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .sidebar {
+    padding: 15px;
+  }
+
+  .header img {
+    width: 100px;
+  }
+
+  .repo-card {
+    padding: 14px;
+  }
+
+  .repo-card h3 {
+    font-size: 16px;
+  }
+
+  .repo-card p {
+    font-size: 13px;
+  }
+}
